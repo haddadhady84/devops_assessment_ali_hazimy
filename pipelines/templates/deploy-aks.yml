@@ -1,0 +1,5 @@
+parameters:
+- name: environment
+  type: string
+steps:
+- script: echo "TODO ${{ parameters.environment }}"

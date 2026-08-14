@@ -1,0 +1,20 @@
+trigger:
+- main
+pool:
+ vmImage: ubuntu-latest
+variables:
+ imageRepository: customer-api
+ imageTag: latest
+stages:
+- stage: Build
+  jobs:
+  - job: Build
+    steps:
+    - script: echo "TODO build/test"
+    - script: echo "TODO docker"
+- stage: Deploy
+  dependsOn: Build
+  jobs:
+  - job: Deploy
+    steps:
+    - script: echo "TODO deploy"
